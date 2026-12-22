@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: cvat-cli
-  version: "2.86.0"
+  version: "2.87.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/cvat_cli-${{ version }}.tar.gz
-  sha256: c9a92a20fddbf7c094cb22aab268eb393bdc889ac8a16bbbf33c3332847a31e0
+  sha256: 6cfe54fbf1660c70f74e6805ba6d2ed606697cff31bf64a9b301821dfaacd55d
 
 build:
   number: 0
